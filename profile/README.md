@@ -7,12 +7,9 @@ You can find us on our [discord](https://discord.gg/ykaB7EnYQj) server.
 + [ConsolidatedORES](https://github.com/Thorfusion/ConsolidatedORES) Original
 + [Titanpower](https://github.com/Thorfusion/Titanpower) Original
 + [qcraft](https://github.com/Thorfusion/qcraft)
-+ [Wizardry](https://github.com/Thorfusion/Wizardry)
-+ [TerralizationCompat](https://github.com/Thorfusion/TerralizationCompat) Original
-+ [inventory-tweaks](https://github.com/Thorfusion/inventory-tweaks)
++ [Wizardry](https://github.com/Thorfusion/Wizardry) GITHUB ONLY
 + [RecurrentComplex](https://github.com/Thorfusion/RecurrentComplex)
 + [IvToolkit](https://github.com/Thorfusion/IvToolkit)
-+ [Nuclear-Control](https://github.com/Thorfusion/Nuclear-Control) Been merged upstream
 + [Metallurgy4](https://github.com/Thorfusion/Metallurgy4)
 
 We have fairly strict licenses on our projects, feel free to contact us for a different license for your usecase
